@@ -1,2 +1,2 @@
 Welcome to the CSC-307-Lucky7 wiki!
-![](https://drive.google.com/file/d/1tOL_2hP3HSnzpkigBbmQrXb9y3fHAdLF/view?usp=sharing)
+![image](https://drive.google.com/uc?export=view&id=1tOL_2hP3HSnzpkigBbmQrXb9y3fHAdLF)
